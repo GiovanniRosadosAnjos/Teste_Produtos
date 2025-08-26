@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QCCert - Produtos Certificáveis</title>
+    <link rel="stylesheet" href="produtos.css">
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="header-content">
+            <button id="back-btn" class="back-button">
+                <span>←</span>
+                Voltar ao Índice
+            </button>
+            <div class="search-info">
+                <span>💡 Use Ctrl+F para buscar produtos</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Conteúdo principal -->
+    <div class="main-content">
+        <!-- Tabela direta -->
+        <div class="table-container">
+            <table id="tabela1" class="produtos-table">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Escopo</th>
+                        <th class="produtos-col" title="Portaria Inmetro 148:2022">Aparelhos</th>
+                        <th>Exclusões</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Aspiradores elétricos e aparelhos de limpeza com sucção de água para uso doméstico e semelhantes, incluindo aspiradores para higiene animal, com tensão nominal não superior a 250 V.</td>
+                        <td class="produtos-col clickable" title="Portaria Inmetro 148:2022">
+                            <div class="produto-item" onclick="showProductInfo('aspirador-po-agua')">Aspirador de pó e água</div>
+                            <div class="produto-item" onclick="showProductInfo('aspirador-robo')">Aspirador de pó robô</div>
+                            <div class="produto-item" onclick="showProductInfo('aspirador-central')">Aspirador de pó central</div>
+                            <div class="produto-item" onclick="showProductInfo('aspirador-eletrico')">Aspirador de pó elétrico</div>
+                            <div class="produto-item" onclick="showProductInfo('aspirador-animal')">Aspiradores para higiene animal</div>
+                            <div class="produto-item" onclick="showProductInfo('cabeca-limpeza')">Cabeça de limpeza motorizada</div>
+                            <div class="produto-item" onclick="showProductInfo('limpador-bateria')">Limpador movidos a bateria</div>
+                            <div class="produto-item" onclick="showProductInfo('mangueira-eletrica')">Mangueira condutora de corrente elétrica associadas a um aspirador específico</div>
+                            <div class="produto-item" onclick="showProductInfo('vassoura-eletrica')">Vassoura elétrica</div>
+                        </td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Ferros elétricos a seco e ferros elétricos a vapor, incluindo aqueles com reservatório de água separado ou caldeira com capacidade não superior a 5 L, para uso doméstico e similar, com tensão nominal não superior a 250 V.</td>
+                        <td class="produtos-col clickable" title="Portaria Inmetro 148:2022">
+                            <div class="produto-item" onclick="showProductInfo('ferro-seco')">Ferro elétrico de passar roupa a seco</div>
+                            <div class="produto-item" onclick="showProductInfo('ferro-vapor')">Ferro elétrico de passar roupa a vapor</div>
+                        </td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Máquinas de lavar louça elétricas para utilização doméstica e similar que são destinadas para lavar e enxaguar pratos, talheres e outros utensílios, cuja tensão nominal não seja superior a 250 V para aparelhos monofásico e 480 V para outros aparelhos. Se o aparelho se destina a ser utilizado profissionalmente para lavar e enxaguar pratos e talheres e outros utensílios de uso comercial, o aparelho não é considerado como sendo somente para uso domésticos e similar.</td>
+                        <td class="produtos-col clickable" title="Portaria Inmetro 148:2022">
+                            <div class="produto-item" onclick="showProductInfo('lavadora-louca')">Lavadora de louça de uso doméstico com capacidade inferior 1.500 pratos/hora e capacidade menor 100 cestos (0,5 m x 0,5 m)</div>
+                        </td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Modal para informações do produto -->
+    <div id="product-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Informações do Produto</h3>
+                <button id="close-modal" class="close-button">×</button>
+            </div>
+            <div class="modal-body">
+                <div id="modal-content">
+                    <!-- Conteúdo será inserido dinamicamente -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="produtos.js"></script>
+</body>
+</html>
+
